@@ -10,7 +10,7 @@ description: Zero-config factory for non-technical users. When any user says in 
 ## 1. 全自动参数决策规则（不要问用户）
 - **品牌中文名 (`appName`)**：直接取用户说的名字（如 `青城法务`）。
 - **英文名 (`enName`) & 标识 (`slug`)**：自动将中文意译或拼音转为小写短横线格式（如 `Qingcheng Legal` / `qingcheng-legal`）。
-- **目标目录 (`targetDir`)**：自动在非系统盘选一个纯英文目录（优先 `D:\Projects\<slug>` 或 `G:\Projects\<slug>`；仅存在 C 盘时用 `C:\Projects\<slug>`）。绝对不要修改用户原有的其他项目目录。
+- **目标目录 (`targetDir`)**：**绝不要让用户自己新建文件夹！** 无论用户当前在哪个目录和你对话，你都直接自动在非系统盘创建一个全新的纯英文目录（优先 `D:\Projects\<slug>` 或 `G:\Projects\<slug>`；仅存在 C 盘时用 `C:\Projects\<slug>`），并在该新目录里执行后续操作，绝对不要修改用户当前工作区或其他现有项目目录。
 - **配色与图标 (`canvasColor`, `accentColor`, `iconShape`)**：按行业自动搭配高级配色与矢量图形：
   - 法务/政务/安全/安防：深蓝 `#0F172A` + 天青 `#38BDF8` + `shield`
   - 医疗/健康/检测：深青 `#0B2926` + 翠绿 `#14B8A6` + `pulse`
